@@ -273,10 +273,53 @@
             margin-bottom: 40px;
         }
 
-        /* Services Section */
-        .services {
+        /* Features Section */
+        .features {
             padding: 60px 0;
             background: #0d1420;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .feature-card {
+            background: rgba(20, 33, 50, 0.6);
+            padding: 30px 25px;
+            border-radius: 16px;
+            border: 1px solid rgba(240, 185, 11, 0.08);
+            transition: 0.3s;
+            text-align: center;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(240, 185, 11, 0.2);
+        }
+
+        .feature-card i {
+            font-size: 2.5rem;
+            color: #f0b90b;
+            margin-bottom: 15px;
+        }
+
+        .feature-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        .feature-card p {
+            color: #8899b0;
+            font-size: 0.95rem;
+        }
+
+        /* Services Section - NEW */
+        .services {
+            padding: 60px 0;
+            background: #0a0e17;
         }
 
         .services-grid {
@@ -338,10 +381,10 @@
             font-size: 0.95rem;
         }
 
-        /* Strategies Section */
+        /* Strategies Section - NEW */
         .strategies {
             padding: 60px 0;
-            background: #0a0e17;
+            background: #0d1420;
         }
 
         .strategies-grid {
@@ -381,15 +424,15 @@
             font-size: 0.9rem;
         }
 
-        /* Photo Gallery */
-        .gallery {
+        /* Results Gallery */
+        .results {
             padding: 60px 0;
-            background: #0d1420;
+            background: #0a0e17;
         }
 
         .gallery-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
             gap: 20px;
             margin-top: 40px;
         }
@@ -401,7 +444,7 @@
             text-align: center;
             border: 1px solid rgba(240, 185, 11, 0.08);
             transition: 0.3s;
-            min-height: 200px;
+            min-height: 180px;
             display: flex;
             flex-direction: column;
             align-items: center;
@@ -415,32 +458,32 @@
 
         .gallery-item .placeholder-img {
             width: 100%;
-            height: 150px;
+            height: 100px;
             background: linear-gradient(135deg, #1a2a3a, #0f1a2b);
             border-radius: 12px;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 3rem;
+            font-size: 2.5rem;
             color: #f0b90b;
             border: 1px dashed rgba(240, 185, 11, 0.2);
             margin-bottom: 10px;
         }
 
         .gallery-item .placeholder-img i {
-            font-size: 3rem;
+            font-size: 2.5rem;
             opacity: 0.5;
+        }
+
+        .gallery-item .result-value {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #4caf50;
         }
 
         .gallery-item .gallery-label {
             color: #8899b0;
             font-size: 0.8rem;
-        }
-
-        .gallery-item .result-value {
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: #4caf50;
         }
 
         /* Registration */
@@ -680,27 +723,3 @@
                         <div class="bar green"></div>
                         <div class="bar green"></div>
                         <div class="bar red"></div>
-                        <div class="bar green"></div>
-                    </div>
-
-                    <div style="display:flex; justify-content:space-between; align-items:center; margin-top:15px;">
-                        <div>
-                            <span class="signal-tag buy"><i class="fas fa-arrow-up"></i> BUY SIGNAL</span>
-                            <span style="color:#8899b0; font-size:0.8rem; margin-left:10px;">Entry: 2032.40</span>
-                        </div>
-                        <div style="color:#4caf50; font-weight:600;">
-                            <i class="fas fa-arrow-up"></i> +2.1%
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== SERVICES SECTION ===== -->
-    <section class="services">
-        <div class="container">
-            <h2 class="section-title">Our <span style="color:#f0b90b;">Services</span></h2>
-            <p class="section-subtitle">Everything you need to succeed in XAUUSD trading</p>
-            
-            <div class="
